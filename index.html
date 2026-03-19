@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Brandt Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Brandt Store</h1>
+<button onclick="toggleCart()">🛒 Cart (<span id="cart-count">0</span>)</button>
+</header>
+
+<section class="products">
+
+<div class="product">
+<h3>Website Package</h3>
+<p>R500</p>
+<button onclick="addToCart('Website Package', 500)">Add to Cart</button>
+</div>
+
+<div class="product">
+<h3>App Development</h3>
+<p>R800</p>
+<button onclick="addToCart('App Development', 800)">Add to Cart</button>
+</div>
+
+<div class="product">
+<h3>Consultation</h3>
+<p>R300</p>
+<button onclick="addToCart('Consultation', 300)">Add to Cart</button>
+</div>
+
+</section>
+
+<div id="cart" class="cart hidden">
+<h2>Your Cart</h2>
+<ul id="cart-items"></ul>
+<p>Total: R<span id="total">0</span></p>
+<button onclick="checkout()">Checkout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
